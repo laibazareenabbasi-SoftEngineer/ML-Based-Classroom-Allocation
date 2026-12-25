@@ -1,0 +1,12 @@
+
+room_id,room_name,room_capacity,projector_available,computers_available,room_type
+R101,Room A,50,1,25,Computer Lab
+R102,Room B,60,0,0,Lecture Room
+R103,Room C,40,1,30,Computer Lab
+R104,Room D,100,1,0,Lecture Room
+R105,Room E,35,0,0,Lecture Room
+R106,Room F,80,1,40,Computer Lab
+R107,Room G,45,1,0,Lecture Room
+R108,Room H,120,1,50,Computer Lab
+R109,Room I,30,0,0,Lecture Room
+R110,Room J,70,1,20,Computer Lab

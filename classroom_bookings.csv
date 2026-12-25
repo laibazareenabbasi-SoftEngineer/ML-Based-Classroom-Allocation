@@ -1,0 +1,8 @@
+booking_id,room_id,date,start_time,end_time,course_name
+B001,R101,2027-01-11,09:00,11:00,Artificial Intelligence
+B002,R103,2027-01-11,10:00,12:00,Database Systems
+B003,R104,2027-01-11,13:00,15:00,Software Engineering
+B004,R106,2027-01-12,09:00,11:00,Machine Learning
+B005,R108,2027-01-12,12:00,14:00,Computer Networks
+B006,R104,2027-12-11,09:00,11:00,Artificial Intelligence
+B007,R104,2026-12-16,09:00,11:00,Operating system
